@@ -48,16 +48,12 @@ studentID: XXXXX
 Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
 ```
 
-代码块间距测试。
+行内代码： `pandoc`。
 
 ```py
+# This is code comment
 def example():
     print("Hello, World!")
-
-
-"""
-使用了 zebraw 渲染代码块
-"""
 ```
 
 # 还是一级标题
