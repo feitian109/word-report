@@ -1,0 +1,10 @@
+filters:
+  - filter/info.lua
+  - filter/toc.lua
+  - pandoc-crossref
+  - filter/equation-table.lua
+  - filter/horizontal-rule.lua
+  - filter/code-block-table.lua
+
+metadata-file: config/crossref.yaml
+reference-doc: reference.docx
